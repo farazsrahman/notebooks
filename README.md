@@ -1,6 +1,6 @@
 # Faraz's Research Notebooks
 
-Welcome! Mathematicians and Computer Scientists have worked hard to model the world in oh so many ways. This is where I go to learn more about these methods. Most of the code here is written by Claude, but I try to write all of the markdown by hand, both for clarity of exposition and my own practice. 
+Welcome! Mathematicians and Computer Scientists have worked hard to model the world in many ways. This is where I go to learn more about these methods. Most of the code here is written by Claude, but I try to write all of the markdown by hand, both for clarity of exposition and my own practice. 
 
 If you are curious here are some completed / proofed notebooks that you can read through beginning to end
 1) [fisher.ipynb](fisher.ipynb)
